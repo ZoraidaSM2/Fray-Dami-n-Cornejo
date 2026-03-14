@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="es">
+    <teiHeader>
+
+        <fileDesc>
+            <titleStmt>
+                <title><ref target="edco.xml">Guardar la mujer es ley</ref></title>
+                <author ref="#corn" cert="medium"><ref target="edco.xml">Fray Damián Cornejo </ref>><note>Este poema solo aparece atribuido a Cornejo en dos manuscritos</note></author>
+
+            </titleStmt>
+                <publicationStmt><p>Edición crítica de algunos poemas de fray Damián Cornejo</p>
+                </publicationStmt>
+      
+            <sourceDesc>
+                <bibl> <note>Este poema no ha sido publicado previamente</note></bibl>
+               
+                <listWit>
+                    <witness><ref target="edco.xml">D</ref><locus></locus>201</witness>
+                    <witness><ref target="edco.xml">S</ref><locus></locus>109</witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+ <profileDesc>
+                <abstract>
+                    <p>El poema expone en tono jocoso la facilidad que posee la mujer de cometer adulterio.
+                 </p>
+                </abstract>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="udec">
+                <head><app><lem wit="S">De cuanto peligro es la mujer</lem><rdg wit="D">Una décima</rdg></app></head>
+
+                <lg type="décima" rhyme="abbaaccddc"> 
+                   
+                    <l n="1">Guardar la mujer es l<rhyme>ey</rhyme><note n="22">La Iglesia consideraba el adulterio (masculino y femenino) como un pecado y, por tanto, como un delito, pero la justicia civil únicamente lo estimaba así cuando lo cometía la mujer. 
+                        Desde la Edad Media, si una esposa era infiel, “la justicia entregara a los adúlteros –junto con los bienes de la esposa– 
+                        al marido para que él hiciese con ellos lo que desease, sin excluir que pudiese matarlos”<bibl>Sánchez-Pérez, María. “El adulterio y la violencia femenina en algunos pliegos sueltos poéticos del siglo XVI”, Revista de dialectología y tradiciones populares, 68, 2, 289, 2013. <ref>http://dra.revistas.csic.es/index.php/dra/article/view/296/301</ref>
+                        </bibl></note>,</l>
+                    <l n="2">siendo el mayor impos<rhyme>ible</rhyme>.</l>
+                    <l n="3">Es tan fiera, es tan horr<rhyme>ible</rhyme></l>
+                    <l n="4">que de un hombre forma un bu<rhyme>ey</rhyme>.</l>
+                    <l n="5">El marido de esta gr<rhyme>ey</rhyme><note n="23">Se trata de una metáfora para expresar que el hornor del marido “rebaño” se halla a merced de la voluntad de la mujer “pastor”.</note></l>
+                    <l n="6">que confía y no lo s<rhyme>abe</rhyme></l>
+                    <l n="7">tiene disculpa muy gr<rhyme>ave</rhyme>,</l>
+                    <l n="8">pues es peligro no<rhyme>torio</rhyme></l>
+                    <l n="9">honor que está en escri<abbr>torio</abbr></l>
+                    <l n="10">de[l] que todos tienen ll<rhyme>ave</rhyme> <note n="24">Podría ser una alusión al adulterio que comete la protagonista de Los comendadores de Córdoba, doña Beatriz, la cual expresa su infidelidad mediante la metáfora del mobiliario de su lecho:  “¡Ay, don Jorge! Enjuga presto cuatro sábanas de Holanda / Saca pastillas, pues sabes, del escritorio pequeño / haz fiestas al nuevo dueño. ¿Qué aguardas? Toma las llaves” (Kirschner 551).<bibl> Kirschner, Teresa J. “El dicurso sexual como subversion del amor en Lope de Vega”, Estado actual de los studios sobre El Siglo de Oro.  Manuel García Martín (ed.). Salamanca. Ediciones de la Universidad de Salamanca, 1993, 549-560. <ref>https://cvc.cervantes.es/literatura/aiso/pdf/02/aiso_2_2_006.pdf
+                      </ref></bibl>  </note>.</l>
+                </lg>
+            </div>
+        </body>
+    </text>
+</TEI>
+

@@ -1,0 +1,343 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="edicionpoesiacornejo.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<teiCorpus xmlns="http://www.tei-c.org/ns/1.0" xml:lang="es">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title xml:id="edco"> Edición crítica de algunos poemas de fray Damián Cornejo</title>
+                <author xml:id="corn">Fray Damián Cornejo 
+                    <date>1629-1707</date>
+                    <note>Cronista palentino de la Orden de San Francisco y obispo de Orense (1694-1707)</note>
+          </author>
+                <respStmt>
+                    <name>Zoraida Sánchez Mateos </name>
+                    <resp>editor</resp>
+                </respStmt>
+                <funder> Universidad de Valladolid </funder>
+            </titleStmt>
+            <publicationStmt>
+                <publisher> Sin determinar  </publisher>
+                <pubPlace> Sin determinar </pubPlace>
+                <date when="2019">2019</date>
+                <availability>
+                    <p> Licencia Creative Commons: Atribución-No Comercial-Compartir Igual 	(CC BY-NC-SA)</p>
+                </availability>
+            </publicationStmt>
+            <sourceDesc>   
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Biblioteca Nacional de España</institution>
+                        <idno type="wing">2245</idno>
+                        <altIdentifier>
+                            <idno>G. 408</idno>
+                        </altIdentifier>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title xml:id="D">Obras poéticas del Padre Cornejo</title>
+                            <textLang mainLang="es">Español</textLang>
+                            <epigraph>
+                                <note>En la segunda hoja de guarda una nota firmada por “Méndez”
+                                    parece indicar su poseedor original: “Este libro es propiedad de
+                                    Don Miguel de Arratiguibel y Gorospe”.</note>
+                            </epigraph>
+                            <msItem>
+                                <note>Incluye poemas atribuidos a fray Damián Cornejo (ff. 1-201v) y
+                                    a Eugenio Gerardo Lobo (ff. 202-225)</note>
+                            </msItem>
+                            <msItemStruct>
+                                <bibl>AA.VV.<hi rend="italic"> Catálogo de manuscritos de la
+                                        Biblioteca Nacional con poesía en castellano de los siglos
+                                        XVI y XVII</hi>, 1. Madrid: Arco Libros, 1998. 215-256.
+                                    Impreso. </bibl>
+                                <filiation> Guarda relación con el manuscrito "S 156" de la
+                                    Biblioteca Menéndez Pelayo</filiation>
+                            </msItemStruct>
+                        </msItem>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codice" style="encuadernacion_pergarmino">
+                            <supportDesc material="papel">
+                                <extent>225 ff.<ref target="URL">http://bdh-rd.bne.es/viewer.vm?id=0000089499</ref>
+                                    <dimensions extent="215 x 154"/>
+                                </extent>
+                                <foliation>Antigua</foliation>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>Manuscrito escrito a una sola mano.</p>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notAfter="1715" notBefore="1690">Finales del siglo XVII principios del siglo XVIII</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+                
+                
+                
+                
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Biblioteca Fundación Bartolomé March</institution>
+                        <idno>406</idno>
+                        <altIdentifier>
+                            <idno>23/4/2. Procede de la Biblioteca de Medinaceli, nº 145</idno>
+                        </altIdentifier>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title xml:id="M">Obras poéticas M. S. del
+                                Rev[erendísi]mo y Ilustrísi]mo señor don Fray Damián Cornejo, Obispo
+                                de Orense, que también compuso la Crónica de nuestro Padre san
+                                Francisco con el acierto que es notorio</title>
+                            <textLang mainLang="es">español</textLang>
+                            <msItem>
+                                <note>Contiene poesías atribuidas a Damián Cornejo</note>
+                            </msItem>
+                            <msItemStruct>
+                                <bibl>Carreira, Antonio. “La obra poética de Damián Cornejo: cuatro
+                                    manuscritos más y uno menos”. <hi rend="italic">Criticón,</hi>
+                                    103-104 (2008): 42. </bibl>
+                                <filiation>Guarda relación con el manuscrito "Egerton 1889" de la
+                                    Bristish Library y con el "E-39-6654" de la Biblioteca de la
+                                    Real Academia Española</filiation>
+                            </msItemStruct>
+                        </msItem>
+                        
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codice">
+                            <supportDesc material="papel" style="encuadernacion_pergamino">
+                                <extent>346 ff.<dimensions extent="(155 x 215)"/>
+                                </extent>
+                                <foliation>Antigua</foliation>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>Manuscrito escrito a una sola mano</p>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notAfter="1700" notBefore="1670"> Finales del siglo XVII</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+            
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Biblioteca Menéndez Pelayo</institution>
+                        <idno>156</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title xml:id="S">Obras lírica, humanas y sagradas por el reverendísimo padre Damián Cornejo...</title>
+                            <textLang mainLang="es">Español</textLang>
+                            <msItem>
+                                <note>Contiene poesías atribuidas a Damián Cornejo</note>
+                            </msItem>
+                        </msItem>
+                        <msItemStruct><bibl>Artigas y Ferrando. Miguel. “Catálogo de los manuscritos de la Biblioteca”. Boletín de la Biblioteca Menéndez Pelayo, Santander: Biblioteca Menéndez, 1926. 376-384
+                        </bibl>
+                            <filiation> Guarda relación con el manuscrito 2245 de la Biblioteca Nacional de España</filiation>
+                        </msItemStruct>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codice">
+                            <supportDesc material="papel" style="Encuadernacion_pasta">
+                                <extent> 149 ff. <dimensions extent="(210 x 150)"/>
+                                </extent>
+                                <foliation>Antigua</foliation>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>Manuscrito escrito a dos manos.</p>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notAfter="1740" notBefore="1735"> Primer tercio del siglo
+                                XVIII: 1737</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+              
+                
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Biblioteca de la Real Academia Española</institution>
+                        <idno>E-39-6654</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title xml:id="A">Obras del padre Cornejo. Asuntos sacros</title>
+                            <textLang mainLang="es">Español</textLang>
+                            <msItem>
+                                <note>Contiene poesías atribuidas a Damián Cornejo</note>
+                            </msItem>
+                        </msItem>
+                        <msItemStruct><bibl>Carreira, Antonio. “La obra poética de Damián Cornejo: cuatro manuscritos más y uno menos”. Criticón, 103-104 (2008): 42.
+                        </bibl>
+                            <filiation> Guarda relación con el manuscrito "406" de la Biblioteca Fundación Bartolomé March y con el "Egerton 1889" de la British Library</filiation>
+                        </msItemStruct>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codice">
+                            <supportDesc material="papel" style="Encuadernacion_piel_burdeos">
+                                <extent> 113 ff. <dimensions extent="(220 x 160)"/>
+                                </extent>
+                                <foliation>Moderna</foliation>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>Manuscrito escrito a una sola mano.</p>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notAfter="1760" notBefore="1740"> Primer tercio del siglo
+                                XVIII- mediados del siglo XVIII</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+                
+                
+                <msDesc>
+                    <msIdentifier>
+                        <institution>Brithis Library</institution>
+                        <idno>Egerton-1889</idno>
+                    </msIdentifier>
+                    <msContents>
+                        <msItem>
+                            <title xml:id="B">Obras poéticas M. S. del
+                                reverendísimo padre fr[ay] Damián Cornejo, que también compuso la
+                                Crónica de nuestro padre san Francisco</title>
+                            <textLang mainLang="es">Español</textLang>
+                            <msItem>
+                                <note> Manuscrito facticio que contiene múltiples poesías atribuidas
+                                    a Damián Cornejo, algunos poemas humanos de Luis de Ulloa y de
+                                    León Marchante y diversas anotaciones sobre la obra "Enfrosina"
+                                    de Jorge Ferreira. </note>
+                            </msItem>
+                        </msItem>
+                        <msItemStruct>
+                            <bibl>Gayangos, Pascual De. <hi rend="italic">Catalogue of the
+                                    manuscripts in the Spanish language in the British museum</hi>.
+                                London: University of California Libraries, 1875. 56-62. </bibl>
+                            <filiation>Guarda relación con el manuscrito "406" de la Biblioteca
+                                Fundación Bartolomé March y con el "E-39-6654" de la Biblioteca de
+                                la Real Academia Española </filiation>
+                        </msItemStruct>
+                    </msContents>
+                    <physDesc>
+                        <objectDesc form="codice">
+                            <supportDesc material="papel" style="Encuadernacion_pasta">
+                                <extent>116 ff. <dimensions extent="(110 x 160)"/>
+                                </extent>
+                                <foliation>Antigua</foliation>
+                            </supportDesc>
+                        </objectDesc>
+                        <handDesc>
+                            <p>Manuscrito escrito a varias manos.</p>
+                        </handDesc>
+                    </physDesc>
+                    <history>
+                        <origin>
+                            <origDate notAfter="1730" notBefore="1700"> Primer tercio del siglo
+                                XVIII</origDate>
+                        </origin>
+                    </history>
+                </msDesc>
+                <listWit>
+                    <witness xml:id="BRAE"><ref target="#A">E-39-6654</ref></witness>
+                    <witness xml:id="BL"><ref target="#B">Egerton 1889</ref></witness>
+                    <witness xml:id="BNE"><ref target="#D">2245 </ref></witness>
+                    <witness xml:id="BFM"><ref target="#M">406</ref> </witness>
+                    <witness xml:id="BMP"><ref target="#S">156</ref></witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+        <encodingDesc>
+            <projectDesc>
+                <p>La presente edición crítica en lenguaje marcado XML-TEI forma parte del anexo de
+                    la tesis "Estudio y edición crítica de la poesía de fray Damián Cornejo", que ha
+                    sido realizada por la doctoranda Zoraida Sánchez Mateos bajo la dirección del
+                    catedrático Javier Blasco Pascual (Universidad de Valladolid). El objetivo de
+                    esta es constituir un texto “ideal” que respete en la mayor medida posible el
+                    manuscrito que se ha elegido como base es el 2245 de la BNE "D", pero que
+                    ofrezca una lectura completa y libre de erratas.</p>
+            </projectDesc>
+            <editorialDecl>
+                <correction>
+                    <p> Se han corregido todos los errores ortográficos que presentaban los manuscritos seleccionados.</p>
+                </correction>
+                <normalization>
+                    <p>En la presente edición se ha modernizado la ortografía de acuerdo con la norma académica actual, aunque con algunas excepciones con el propósito de conservar rasgos significativos de la lengua de la época y singularidades estilísticas de los textos. Los criterios que se han seguido para ello se detallan más adelante.  
+                    Por lo que respecta a las consonantes, se han modificado y sistematizado aquellas grafías sin un claro valor fonológico (b/v; c/q; c/z/ç;  j/x/g; i/j; u/v), se ha regularizado el uso de h y los grupos consonánticos de origen similar  (ph, th y ch) y se han eliminado las geminadas (cc, pp y ss). Cuando las consonantes nv aparecen como mb, se recuperan las primeras. Se ha tratado de conservar ciertas peculiaridades de la lengua del momento como los arcaísmos (agora) o alteraciones significativas en su uso (celebro). En relación con las vocales, se han suprimido las dobles (fee), actualizado el uso de y/i y de v/u con valores vocálicos y mantenido todas las formas en las que hay diferencias fonéticas (siguidillas).				
+                    Se han conservado las asimilaciones con pronombre pospuesto y las contracciones morfológicas de preposición más artículo o demostrativo (deste, desa o daquesto y sus variantes) y otras contracciones como enhoramala. Se han mantenido las asimilaciones de líquidas en casos de infinitivo + pronombre enclítico (contemplarla/contemplalla) y las formas arcaicas de futuros contractos, del tipo verná o tenrá; así como las formas diptongadas hoy perdidas (entriego). Además, se han preservado fenómenos como el laísmo y el leísmo. 
+                    En lo que se refiere a las mayúsculas, se han eliminado todas las palabras que hoy se escriben con minúscula, exceptuando algunas entidades (Dios, Niño, Virgen…), las celebraciones religiosas (Pascuas, Corpus, Adviento…) y las referencias a instituciones e edificios con nombres de santos (convento de San Francisco). El uso de la acentuación y de los signos de interrogación y admiración también han sido adaptados según las normas actuales. Igualmente, se ha procedido con la puntuación. En esta se ha procurado no alterar el sentido conceptual y gramatical de los poemas. 
+                    </p>
+                </normalization>
+                <punctuation>
+                    <p>Los signos de puntuación se han modernizado según las normas establecidas por la norma académica actual. </p>
+                </punctuation>
+            </editorialDecl>
+            <editorialDecl>
+                <p>En el proceso de edición se han llevado a término las siguientes acciones para
+                    aportar una lectura más precisa y rica de los poemas y facilitar su análisis: </p>
+                <p>-Los poemas editados y los autores mencionados poseen un código único "xml :idn" para poder identificarlos.</p>
+                <p>-Se ha señalado si las poesías se atribuyen a un autor o a varios e indicado el grado de certeza de dicha autoría con las etiquetas "low", "medium" y "high".</p>
+                <p>-Se ha marcado tanto la estructura métrica de los poemas "lg type" como su rima "rhyme".</p>
+                <p>-Todos aquellos términos o elementos que se han considerado que precisaban una
+                    aclaración han sido marcados en el cuerpo del poema mediante la etiqueta "note". Las referencia bibliográficas de las notas 
+                    han sido incluidas dentro de estas con el propósito de facilitar su consulta.</p>
+                <p>-Se ha marchado entre corchetes cualquier adición al texto base.</p>
+                <p>-Las variantes de cada poema se han codificado mediante el elemento "rdg" y la
+                    opción seleccionada se ha marcado con la etiqueta "lem".</p>
+                <p>-Se han etiquedado los nombres propios "persName" y los del lugar "placeName" con
+                    el objetivo de poder realizar consultas sobre tales elementos.</p>
+                
+            </editorialDecl>
+        </encodingDesc>
+        <profileDesc>
+            <abstract>
+                <p>El deseo de reivindicar cómo se intentó plasmar en el Bajo Barroco una nueva concepción de la lírica nos ha llevado a rescatar del casi total olvido los poemas de un ingenioso y aclamado cronista seráfico. Los versos de fray Damián Cornejo son un fiel retrato del afán de los poetas de este periodo de ofrecer al público composiciones cargadas de humor, agudezas lingüísticas y referencias populares. Los problemas de autoría que muchas de sus creaciones presentan reflejan también la compleja realidad histórica de la producción y transmisión de la poesía aurisecular. Por ello, en su edición se ha intentado ofrecer una visión completa de estas, manteniendo los textos dubitados y apócrifos y mostrando algunas de las
+                    múltiples variantes que existen de ellas. Los poemas resultantes, en nuestra opinión, ofrecen la que nos ha parecido más adecuada entre todas las soluciones posibles.</p>
+            </abstract>
+        </profileDesc>
+    </teiHeader>
+    <text> 
+    <body> 
+        <div>
+                <index>
+                    <term><ref target="#edco" xml:id="edco.xml">Edición crítica de algunos poemas de
+                            fray Damián Cornejo</ref></term>
+                </index>
+            </div>
+            <div>
+                <index>
+                    <term><ref target="hqlg.xml" xml:id="hqlg">Haced que la gracia
+                        encuentre</ref></term>
+                </index>
+            </div>
+            <div>
+                <index>
+                    <term><ref target="udec.xml" xml:id="udec">Un dominico enemigo </ref></term>
+                </index>
+            </div>
+            <div>
+                <index>
+                    <term><ref target="halc.xml" xml:id="halc">Hoy a la Concepción aclamaciones
+                        </ref></term>
+                </index>
+            </div>
+            <div>
+                <index>
+                    <term><ref target="glme.xml" xml:id="gmle">Guardar la mujer es ley</ref></term>
+                </index>
+            </div>
+        
+    </body> </text>
+</teiCorpus>

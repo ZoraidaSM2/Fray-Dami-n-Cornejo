@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="es">
+    <teiHeader>
+        <fileDesc>
+            <titleStmt>
+                <title><ref target="edco.xml">Haced que la gracia encuentre </ref></title>
+                <author  ref="#corn" cert="high"><ref target="edco.xml">Fray Damián Cornejo </ref>
+                </author>
+            </titleStmt>
+            <publicationStmt><p>Edición crítica de algunos poemas de fray Damián Cornejo</p>
+            </publicationStmt>
+            <sourceDesc>
+                <bibl> 
+                    <note>A continuación se recoge la referencia sobre la primera impresión del poema, la cual no ha sido tenida en cuenta para la presente edición</note>
+                <editor>
+                    <name>Klaus Pörtl</name>
+                    <title>Das lyrische Werk des Damián Cornejo (1629-1707)</title>
+                    <date>1978</date>
+                </editor>
+                <pubPlace>München</pubPlace>
+                <publisher>Wilhem Fink Verlag
+                </publisher>
+                    <availability> <p>copyright</p></availability>
+                </bibl>
+                <listWit>
+                    <witness><ref target="edco.xml">D</ref><locus>196</locus></witness> 
+                    <witness><ref target="edco.xml">S</ref><locus>143v</locus></witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+        <profileDesc>
+            <abstract>
+                <p>El poema recrea con humor el nacimiento de Cristo</p>
+            </abstract>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="hqlg" type="quintillas">
+                <head>Al Nacimiento  <app> <lem wit="D">Al Nacimiento</lem> <rdg wit="S">Al mismo asunto</rdg></app>
+                </head>
+                <lg type="quintilla" rhyme="abaab" subtype="consonante"> 
+ 
+                    <l n="1">Haced que la gracia encu<rhyme>entre</rhyme>,</l>
+                    <l n="2"><persName>María</persName>, que aunque tras<rhyme>noche</rhyme></l>
+                    <l n="3">del fruto de vuestro vi<rhyme>entre</rhyme></l>
+                    <l n="4">ciego soy                         
+                        <note n="1">La relevancia que en el siglo XVII adquirió
+                            el personaje del ciego, como motivo burlesco culto, en los poemas religiosos es
+                            analizada por Inmaculada Osuna <bibl xml:id="Oslasora"> Osuna, Inmaculada «Las oraciones y coplas de ciego como motivo
+                                burlesco culto en la poesía religiosa del siglo XVII», en <hi rend="italic">Eros
+                                    divino: estudios sobre la poesía religiosa iberoamericana del siglo
+                                    XVII</hi>, ed. J. Olivares, Zaragoza, Universidad de Zaragoza, 335-366.
+                                2010.<ref target="URL">www.googlehttps://books.google.es/</ref></bibl>
+                                </note>
+                            <app><lem wit="D">que</lem><rdg wit="S">y</rdg></app> canto <rhyme>entre</rhyme></l>
+                    <l n="5">los gallos a media<rhyme>noche</rhyme><note n="2">Celebración de la Misa de Gallo. </note>
+                    </l></lg>
+                
+                <lg type="quintilla" rhyme="cdccd"> 
+                    <l n="6">Ya saben como el malv<rhyme>ado</rhyme></l>
+                    <l n="7">le dijo a <persName>Adán</persName> sin seg<rhyme>undo</rhyme>:</l>
+                    <l n="8">“come del manjar ved<rhyme>ado</rhyme>,</l>
+                    <l n="9">cuando hagas un pec<rhyme>ado</rhyme></l>
+                    <l n="10">será todo lo del m<rhyme>undo</rhyme>”.</l></lg>
+                
+                <lg type="quintilla" rhyme="efeef"> 
+                    <l n="11">Cayó desde aqueste d<rhyme>ía</rhyme></l>
+                    <l n="12">en la masa uni vers<rhyme>al</rhyme></l>
+                    <l n="13">el tizón  <note>Metáfora del pecado original.</note>
+                        que promet<rhyme>ía</rhyme></l>
+                    <l n="14">y es de advertir que Mar<rhyme>ía</rhyme></l>
+                    <l n="15">fue harina de otro cost<rhyme>al</rhyme>
+                        <note n="4">Harina de otro costal: “Ser muy ajeno o diferente de otra cosa
+                            con que es comparado”<bibl xml:id="DRAE"
+                                >Real Academia Española. <hi rend="italic">Diccionario de la Real
+                                    Academia Española.</hi> 2019.<ref target="URL"
+                                    >http://www.rae.es/</ref></bibl>. Sirve para señalar que María
+                            no forma parte de “la masa universal” (v. 12), pues su puro origen la
+                            diferencian del resto de humanos. </note>. </l>
+                    </lg>
+                <lg type="quintilla" rhyme="ghggh"> 
+                    <l n="16">En efecto, sucedi<rhyme>ó</rhyme></l>
+                    <l n="17">que nuestro padre prim<rhyme>ero</rhyme></l>
+                    <l n="18">de aquella fruta <note n="5">Se trata del “manjar vedado” (la manzana del Edén). Esta fuente del pecado sirve como contraposición del “fruto” (v. 3), 
+                        que trae la salvación. </note>prob<rhyme>ó</rhyme>,</l>
+                    <l n="19">pero aunque Adán pec<rhyme>ó</rhyme>,</l>
+                    <l n="20"><name>Dios</name> vino a pagar el p<rhyme>ero</rhyme>.</l>
+                </lg>
+                    
+                <lg type="quintilla" rhyme="jkjjk"> 
+                        <l n="21">La forma de humano c<rhyme>obra</rhyme>,</l>
+                        <l n="22">y una doncella de esp<rhyme>anto</rhyme></l>
+                        <l n="23">hoy le parió sin zoz<rhyme>obra</rhyme>,</l>
+                        <l n="24">luego dirán que por <rhyme>obra</rhyme></l>
+                    <l n="25">fue del <name>Espíritu S<rhyme>anto</rhyme></name>.</l>
+                    </lg>
+   
+                <lg type="quintilla" rhyme="lmllm"> 
+                        <l n="25">Estaba papando vi<rhyme>ento</rhyme> </l>
+                        <l n="26">el buey junto a la mul<rhyme>eta</rhyme>, </l>
+                        <l n="27"><app><lem wit="S">tan mojado que de int<rhyme>ento</rhyme></lem>
+                        <rdg wit="D">qué intento tan mojado</rdg></app></l>
+                        <l n="29">parece que al Nacimi<rhyme>ento</rhyme>o</l>
+                        <l n="30">vino por mar en carr<rhyme>eta</rhyme>.</l></lg>
+                
+                <lg type="quintilla" rhyme="nñnoñ"> 
+                    <l n="31">Diole a <persName>José</persName> compas<rhyme>ión</rhyme> </l>
+                        <l n="32">la vida de su chiqu<rhyme>illo</rhyme>,</l>
+                        <l n="33">por buscarle con trai<rhyme>ción</rhyme> </l>
+                    <l n="34"><persName>Judas</persName> y <persName>Herodes</persName>, los d<rhyme>os</rhyme></l>
+                    <l n="35">señores de horca y cuch<rhyme>illo</rhyme>  <note n="6">Señor de horca y cuchillo: Esta expresión, relacionada con el poder aplicar la pena capital, remite a la muerte por ahorcamiento del apóstol y a la “matanza de los 
+                        inocentes” que el rey de <placeName>Judea</placeName> acometió.  </note>.</l></lg>
+                
+                <lg type="quintilla" rhyme="pqprq"> 
+                    <l n="36"> 
+                        <note n="7"><persName>Bartolo</persName>San Bartolomé.</note>, que a su entend<rhyme>er</rhyme></l>
+                         <l n="37">fue de Herodes persegu<rhyme>ido</rhyme>, </l>
+                         <l n="38">dijo, viéndole nac<rhyme>er</rhyme>: 
+                         <l n="39">“Niño, bien podéis hacer cu<rhyme>enta</rhyme></l>
+                         <l n="40">que hoy habéis nac<rhyme>ido</rhyme>".</l>
+                    </l>
+                             
+                         <lg type="quintilla" rhyme="cscct"> 
+                             <l n="41"><persName>Perote</persName><note n="8">San Pedro.</note>, que es muy preci<rhyme>ado</rhyme></l>
+                        <l n="42">de cortés en la parola, vi<rhyme>endo</rhyme></l>
+                        <l n="43">que al mundo ha roda<rhyme>ado</rhyme>, </l>
+                        <l n="44">entró diciendo: “Alab<rhyme>ado</rhyme> </l>
+                             <l n="45">sea el niño de la b<rhyme>ola</rhyme>”<note n="9">Se trata de una advocación de Cristo, que se representa en la iconografía tradicional con la figura del Niño Dios con un orbe en la mano para mostrar su poder sobre el mundo.    </note>. </l>
+                    </lg>
+                         
+                         <lg type="quintilla" rhyme="eueeu"> 
+                            <l n="46">Lo que a Dios se le ofrec<rhyme>ía</rhyme></l>
+                            <l n="47">cargaba un pastor con <rhyme>ello</rhyme>,</l>
+                            <l n="48">y aunque José lo ped<rhyme>ía</rhyme>,</l>
+                            <l n="49">se lo llevaba y dec<rhyme>ía</rhyme>: </l>
+                            <l n="50">A Dios daré cuenta de<rhyme>ello</rhyme>”
+                                <note n="10">La expresión “dar cuenta” señala con humor cómo san José desea ser recompensado por su superior (Dios) por  haber realizado la labor de ser el padre de Jesús. Esta acción se relaciona en el poema con “hacer cuenta” (v. 39), 
+                                    ya que es el nacimiento de Cristo el que origina tal encargo.</note>.</l>
+                </lg>
+                </lg>
+                
+   
+            </div>
+         
+         
+        </body>
+    </text>
+</TEI>

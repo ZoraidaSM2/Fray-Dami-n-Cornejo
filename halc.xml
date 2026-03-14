@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="es">
+    <teiHeader>
+
+        <fileDesc>
+            <titleStmt>
+                <title><ref target="edco.xml">Hoy a la Concepción aclamaciones</ref></title>
+                <author ref="#corn" cert="high"><ref target="edco.xml">Fray Damián Cornejo </ref>></author>
+                <author xml:id="leon" cert="low">León Marchante</author>
+
+            </titleStmt>
+                <publicationStmt><p>Edición crítica de algunos poemas de fray Damián Cornejo</p>
+                </publicationStmt>
+      
+            <sourceDesc>
+                <bibl> <note>Este poema no ha sido publicado previamente</note></bibl>
+               
+                <listWit>
+                    <witness><ref target="edco.xml">A</ref><locus></locus>ff. 4 y 27v</witness>
+                    <witness><ref target="edco.xml">B</ref><locus></locus>20</witness>
+                    <witness><ref target="edco.xml">D</ref><locus></locus>194v</witness>
+                    <witness><ref target="edco.xml">M</ref><locus></locus>54</witness>
+                    <witness><ref target="edco.xml">S</ref><locus></locus>107v</witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+ <profileDesc>
+                <abstract>
+                    <p>El poema recrea en tono jocoso la fiesta que preparan los religiosos dominicos en honor de la Inmaculada Concepción. 
+                 </p>
+                </abstract>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="halc" type="soneto">
+                <head>A la procesión que hicieron los padres de <placeName>Santo Domingo</placeName> en reverencia de la Concepción de nuestra Señora </head>
+
+                <lg type="cuarteto" rhyme="abba"> 
+                   
+                    <l n="1">Hoy a <persName>la Concepción</persName> aclamaci<rhyme>ones</rhyme></l>
+                    <l n="2">rinde <placeName>Atocha</placeName> <note n="14">Se trata del Colegio de Atocha (conocido también con el nombre de Convento de Santo Tomás), el cual perteneció a los religiosos dominicos. 
+                        Este se hallaba situado cerca de la madrileña Plaza de Santa Cruz.</note>, y manifi<rhyme>esta</rhyme></l>
+                    <l n="3">que llegan a rendir su altiva cresta <note n="15"> Podría ser una referencia al célebre teólogo dominico Juan Gallo (1520-1578), fiel defensor de las teorías de Santo Tomás. 	 
+                        , </note>  </l>
+                    <l n="4">más que razones, buenas quemaz<rhyme>ones</rhyme>.</l>
+                </lg>
+                <lg type="cuarteto" rhyme="baab"> 
+                    <l n="5">Hoy piadosa en alegres procesi<rhyme>ones</rhyme><note n="16">Daniel Atienza recoge algunos de los impresos donde se detallan cómo se celebraron las fiestas
+                        dedicadas a la Inmaculada Concepción en el siglos XVII.<bibl>"La controversia de la Inmaculada Concepción a través de los impresos dE los siglos XVII y XVIII"<hi rend="italic"> Documentos de trabajo
+                            U.C.M.</hi> Biblioteca Histórica; 2016.23-26.<ref>https://eprints.ucm.es/38590/1/DT2016-14.pdf</ref></bibl>)</note></l>
+                    <l n="6">de quien ayer escarnios hace fiesta,</l>
+                    <l n="7"><app><lem wit="D, S">se</lem><rdg wit="A, B, M">hoy</rdg></app> limpia su opinión <note n="17"><ref target="udec.xml" sameAs="nota 12" >Opinión piadosa  </ref> </note>, aunque le cu<rhyme>esta</rhyme></l>
+                    <l n="8">sacar la mancha más de mil jab<rhyme>ones</rhyme><note n="18">Se recurre a léxico asociado con la Inmaculada Concepción, como “limpia” (v. 7) o “mancha” (v. 8), para referirse al cambio de posición de sus detractores (entre ellos los dominicos) a mediados del siglo XVII. 
+                        Además, se afirma con tono burlesco que los numerosos altercados “manchas” que estos produjeron contra la Virgen, destacan los sucedidos en Sevilla (1615-1622),  no podrán ser “limpiados” fácilmente.</note>  
+                   </l>
+                    </lg>
+                <lg type="terceto" rhyme="cdc"> 
+             
+                    <l n="9">Y pues ya fervorosa y <app><lem wit="D, S">abras<rhyme>ada</rhyme></lem><rdg wit="M">abrasadas</rdg></app></l>
+                    <l n="10">tan santa religión glorias ded<rhyme>ica</rhyme></l>
+                    <l n="11">a esta opinión en fuego acrisol<rhyme>ada</rhyme><note n="19" xml:id="note19">A lo largo del poema se emplean vocablos relacionados con el fuego, como “quemazones” (v. 4), “abrasada” (v. 9) y “acrisolado” (v. 11), para evocar tanto la iconografía de la Inmaculada (una mujer vestida de sol) como su capacidad purificadora. Además, tales términos también hacen referencia a la expiación que tendrán que sufrir los defensores de la postura maculista. El verbo “acrisolar” es también utilizado en otra composición dedicada a la Concepción “De una niña la grandeza”, que se atribuye a Cornejo y Marchante.</note></l>                                        
+              
+               <lg type="terceto" rhyme="dcd"> 
+                   <l n="12">hágase a la pureza fiesta r<rhyme>ica</rhyme>,</l>
+                   <l n="13">que bien <app> <lem wit="D,S">sujeta</lem><rdg wit="A, B, M">segura</rdg></app> está de ser agu<rhyme>ada</rhyme><note n="20">Sirve como contraposición a las diversas referencias sobre el fuego que se realizan en el poema <ref target="#note19"></ref> y también como aviso de las posibles consecuencias negativas que puede ocasionar entre los opositores a la Inmaculada Concepción realizar un festejo en honor de esta. </note>,</l>
+                   <l n="14">aunque caiga este año en domin<rhyme>ica</rhyme><note n="21">Dilogía que, por un lado, sirve como recriminación a la posición maculista de los dominicos y, por otro, recalca las controversias que hubo sobre si se podían o no celebrar ciertas fiestas de la Virgen en domingo, que es el día de la liturgia de Cristo. Esta estrategia retórica también es utilizada en los poemas atribuidos a Cornejo y Marchante “De una niña la grandeza” y “Hoy a la Concepción aclamaciones”.</note></l> 
+                 
+                   </lg>
+                </lg>
+            </div>
+  
+        </body>
+    </text>
+</TEI>

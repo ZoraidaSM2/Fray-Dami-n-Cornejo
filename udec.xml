@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0" xml:lang="es">
+    <teiHeader>
+
+        <fileDesc>
+            <titleStmt>
+                <title><ref target="edco.xml">Un dominico enemigo</ref></title>
+                <author ref="#corn" cert="high"><ref target="edco.xml">Fray Damián Cornejo </ref>></author>
+                <author xml:id="leon" cert="low">León Marchante</author>
+
+            </titleStmt>
+                <publicationStmt><p>Edición crítica de algunos poemas de fray Damián Cornejo</p>
+                </publicationStmt>
+      
+            <sourceDesc>
+                <bibl> <note>Este poema no ha sido publicado previamente</note></bibl>
+               
+                <listWit>
+                    <witness><ref target="edco.xml">A</ref><locus></locus>28</witness>
+                    <witness><ref target="edco.xml">B</ref><locus></locus>20v</witness>
+                    <witness><ref target="edco.xml">D</ref><locus></locus>195v</witness>
+                    <witness><ref target="edco.xml">M</ref><locus></locus>55</witness>
+                    <witness><ref target="edco.xml">S</ref><locus></locus>108</witness>
+                </listWit>
+            </sourceDesc>
+        </fileDesc>
+ <profileDesc>
+                <abstract>
+                    <p>El poema recrea en tono jocoso el ataque de un gato que sufrió un dominico por hablar mal de la Inmaculada Concepción. 
+                 </p>
+                </abstract>
+        </profileDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <div xml:id="udec" type="redondillas">
+                <head><app><lem wit="A,B,D,S">Estando un religioso dominico hablando de la Concepción poco  decente en una visita un gato que estaba en la sala le saltó al pescuezo y le maltrató mucho  </lem><rdg wit="M">A un   religioso dominico que, estando en una visita hablando poco decentemente de la concepción de la Virgen, un gato que estaba en la sala le saltó al pescuezo y le maltrató mucho.</rdg></app>  </head>
+
+                <lg type="redondilla" rhyme="abba"> 
+                   
+                    <l n="1">Un dominico, enem<rhyme>igo</rhyme></l>
+                    <l n="2">de <persName>la Concepción </persName>(qué y<rhyme>erro</rhyme>),</l>
+                    <l n="3">dijo mal de ella, y al p<rhyme>erro</rhyme></l>
+                    <l n="4">le dio un gato su cast<rhyme>igo</rhyme>.
+                   <note n="11"> El poeta recurre a la popular confrontación entre perros y gatos para mostrar la aversión que sienten los inmaculistas frente a las teorías maculistas que defendieron los dominicos. Estos son calificados de “perros”, que en la época era un vocablo que se empleaba para afrentar, especialmente, a moros y judíos.   
+                       Desde 1622, el rey Felipe IV prohibió exponer, tanto en público como en privado, las ideas maculistas, lo cual favoreció la extensión y defensa en los altos y bajos círculos sociales de España de la Inmaculada Concepción <bibl>López Guil, Itziar. Poesía religiosa cómico-festiva del bajo barroco español: estudio y antología. Bern: Peter Lang, 2011. 29-30.</bibl></note>.
+                   </l>
+                </lg>
+                <lg type="redondilla" rhyme="accd"> 
+                    <l n="5">De este prodigio test<rhyme>igo</rhyme></l>
+                    <l n="6">es <placeName>Madrid</placeName>, ya sin rec<rhyme>ato</rhyme></l>
+                    <l n="7">el docto y el mentec<rhyme>ato</rhyme></l>
+                    <l n="8"><app><lem wit="D">defiende</lem><rdg wit="A, B, M, S">defienda</rdg></app>                            
+                        la Concepc<rhyme>ión</rhyme></l>
+                    </lg>
+                <lg type="redondilla" rhyme="dcef"> 
+                    <l n="9">pues esta santa opin<rhyme>ión</rhyme>
+                          <note n="12" sameAs="note 17">“Opinión piadosa” fue el nombre técnico que recibió la creencia de la Inmaculada Concepción hasta que esta se convirtió en dogma de fe en 1854.
+                   </note></l>
+                    <l n="10">sabe defender un g<rhyme>ato</rhyme>.</l>
+                    <l n="11">Si blanco o si negro <rhyme>era</rhyme></l>
+                        <l n="12">el gato, no he averigu<rhyme>ado</rhyme>.</l>
+                   
+                <lg type="redondilla" rhyme="feef"> 
+                    <l n="13">Solo sé que fue ajust<rhyme>ado</rhyme> </l>
+                    <l n="14">tal gatazo a tal perr<rhyme>era</rhyme>,</l>
+                    <l n="15">mas yo que es pardo dij<rhyme>era</rhyme></l>
+                    <l n="16">el que excesos tan bast<rhyme>ardos</rhyme></l>
+                </lg>
+                    
+                <lg type="redondilla" rhyme="fggf"> 
+                    <l n="17">castigó con pies no t<rhyme>ardos</rhyme>,</l>
+                    <l n="18">dándole tan fiera t<rhyme>anda</rhyme>,</l>
+                     <l n="19">pues para el que a 
+                           <app><lem wit="B, D, M">escuras</lem><rdg wit="A, S">oscuras</rdg></app> anda</l>
+                    <l n="20">todos los gatos son p<rhyme>ardos</rhyme>.
+                   <note n="13">Es una adaptación de la frase “De noche todos los gatos son pardos”,
+                   la cual ayuda a recalcar la errónea y oscura visión sobre el origen de la Virgen que sostienen los dominicos. 
+                   </note>
+                   </l>
+                </lg>
+                </lg>
+                                              </div>
+           
+        </body>
+    </text>
+</TEI>
+
